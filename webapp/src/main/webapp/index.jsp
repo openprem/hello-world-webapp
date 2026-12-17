@@ -6,12 +6,12 @@
 
 
     <label for="NAME"><b>ENTER NAME</b></label>
-    <input type="text" placeholder="ENTER FULL NAME " name="NAME" id="NAME" required>
+    <input type="text" placeholder="ENTER FULL NAME" name="NAME" id="NAME" required>
     <br>
     <br>
 
-    <label for="Age"><b>Enter Age</b></label>
-    <input type="text" placeholder="Enter Age" name="Age" id="Age" required>
+    <label for="AGE"><b>Enter Age</b></label>
+    <input type="text" placeholder="ENTER AGE" name="AGE" id="AGE" required>
     <br>
     <br>
     
