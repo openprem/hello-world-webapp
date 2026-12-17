@@ -6,7 +6,7 @@
 
 
     <label for="NAME"><b>ENTER NAME</b></label>
-    <input type="text" placeholder="ENTER FULL NAME" name="NAME" id="NAME" required>
+    <input type="text" placeholder="ENTER FULL NAME " name="NAME" id="NAME" required>
     <br>
     <br>
 
